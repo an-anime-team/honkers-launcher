@@ -18,11 +18,9 @@
 // along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
 use adw::prelude::*;
-
 use anime_launcher_sdk::config::ConfigExt;
 use anime_launcher_sdk::config::schema_blanks::prelude::*;
 use anime_launcher_sdk::is_available;
-
 use enum_ordinalize::Ordinalize;
 
 pub mod game;
@@ -34,7 +32,6 @@ use sandbox::*;
 use environment::*;
 
 use crate::*;
-
 use super::gamescope::*;
 use super::main::PreferencesAppMsg;
 
