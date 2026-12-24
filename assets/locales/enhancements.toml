@@ -921,3 +921,7 @@ tr = "Arkaplanda gerçekleşen Wine olaylarını eşlemek için kullanılan tekn
 uk = "Технологія, що використовується для синхронізації внутрішніх подій Wine"
 vi = "Công nghệ được sử dụng để đồng bộ hóa các sự kiện Wine"
 zh-cn = "同步 Wine 内部事件的技术"
+
+[ntsync-unavailable]
+en = "NTSync is unavailable, check whether the ntsync kernel module is loaded"
+ru = "NTSync недоступен, проверьте что модуль ядра ntsync загружен"
